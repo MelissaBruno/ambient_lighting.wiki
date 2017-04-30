@@ -6,4 +6,10 @@
 <br>
 </p>
 
-The telegraph is a form of digital, long-distance communication developed in the mid 1800's. In essence, it is a device where the sender of a message presses on t
+Ambient lighting is a concept that became popular among hobbyists after the consumer electronic company Phillips released "Ambilight" TV's in 2004. It is a lighting system installed on the back of a television or monitor that adjusts LED's to match the colors and intensities. It creates a glow effect that seemingly extends the edges of the display.
+
+In addition to having the LED's follow the monitor, this project allows for solid color ambient lighting, such as white light or an RGB color with adjustable brightness and the ability to be turned on an off with controls.
+
+# Videos
+
+[![IMAGE ALT TEXT HERE](https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/ambient_video.png?raw=true)](https://www.youtube.com/watch?v=rPrMYXm3sO8)

@@ -12,4 +12,8 @@ In addition to having the LED's follow the monitor, this project allows for soli
 
 # Videos
 
-[![IMAGE ALT TEXT HERE](https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/ambient_video.png?raw=true)](https://www.youtube.com/watch?v=rPrMYXm3sO8)
+<p align="center">
+<a href="https://www.youtube.com/watch?v=rPrMYXm3sO8
+" target="_blank"><img src="https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/ambient_video.png?raw=true" 
+alt="IMAGE ALT TEXT HERE" width="402" height="217" border="10" /></a>
+</p>

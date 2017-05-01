@@ -4,6 +4,8 @@
 
 [The Circuit](https://github.com/MelissaBruno/ambient_lighting/wiki/The-Circuit)
 
+[Mounting LEDs](https://github.com/MelissaBruno/ambient_lighting/wiki/Mounting-LEDs)
+
 **The Code**
 
 * [Processing](https://github.com/MelissaBruno/ambient_lighting/wiki/Processing)

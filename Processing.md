@@ -1,1 +1,1 @@
-hi
+**One thing that may be different for different computers:** Line 56 opens the port to the Arduino for serial communication. Change `Serial.list()[1]` to `Serial.list()[0]` if Arduino is the only serial device connected. Otherwise, place `println(Serial.list());` on a line nearby. When the program is ran this will display the available serial ports 

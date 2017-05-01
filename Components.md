@@ -17,6 +17,10 @@
 * ### USB Cord
   * [Adafruit](https://www.adafruit.com/product/62), $3.95
 
+* ### Arduino and Processing IDE
+  * [Arduino IDE available here](https://www.arduino.cc/en/Main/Software)
+  * [Processing IDE available here](https://processing.org/download/)
+
 * ### Mounting Supplies
   * Tape
   * A piece of cardboard or foam board cut to the size of your monitor works well, unless you are okay with attaching them directly to the back of the monitor.

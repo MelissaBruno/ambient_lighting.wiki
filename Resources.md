@@ -5,3 +5,4 @@
 **FastLED Library**
 
 * http://fastled.io/
+* Wiki: https://github.com/FastLED/FastLED/wiki

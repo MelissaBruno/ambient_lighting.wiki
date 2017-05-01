@@ -2,6 +2,6 @@ I cut a strong piece of poster board to the size of the back of my monitor, cutt
 
 
 <p align="center">
-<img src="https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/rainbow.png?raw=true">
+<img src="https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/layout.png?raw=true">
 <br>
 </p>

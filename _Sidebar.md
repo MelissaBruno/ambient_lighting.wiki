@@ -11,3 +11,5 @@
 * [Processing](https://github.com/MelissaBruno/ambient_lighting/wiki/Processing)
 
 * [Arduino](https://github.com/MelissaBruno/ambient_lighting/wiki/Arduino)
+
+* [Controls](https://github.com/MelissaBruno/ambient_lighting/wiki/Controls)

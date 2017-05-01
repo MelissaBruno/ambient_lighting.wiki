@@ -13,3 +13,5 @@
 * [Arduino](https://github.com/MelissaBruno/ambient_lighting/wiki/Arduino)
 
 * [Controls](https://github.com/MelissaBruno/ambient_lighting/wiki/Controls)
+
+[Resources](https://github.com/MelissaBruno/ambient_lighting/wiki/Resources)

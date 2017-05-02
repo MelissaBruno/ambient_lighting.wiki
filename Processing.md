@@ -8,4 +8,4 @@ The first thing we do is retrieve information about the monitor utilizing the [G
 
 ### Draw
 
-Here is where pixels are captured and sent to the Arduino. The important part of this is Java's [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html) and [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html#createScreenCapture(java.awt.Rectangle)) classes. The BufferedImage object `image` 
+Here is where pixels are captured and sent to the Arduino. The important part of this is Java's [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html) and [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html#createScreenCapture(java.awt.Rectangle)) classes. ` image = robot[d].createScreenCapture(dispBounds[d]);` captures the pixels on the monitor of the area we want to analyze and sets it to the BaufferedImage object `image`. This information is then stores in `screenData`

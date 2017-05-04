@@ -4,7 +4,9 @@ The code begins with two double arrays: one to keep track of the size of the mon
 
 ### Setup
 
-The first thing we do is retrieve information about the monitor utilizing the [GraphicsEnvironment](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsEnvironment.html) and [GraphicsDevice](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsDevice.html) classes in Java and adjust our monitor array to match. Instead of capturing the entire screen and then analyzing that, starting at line 74, the `for` loop determines the locations of rows and columns for pixels that need to be read by finding the location of each LED.
+Lines 55-56 utilize Java's [GraphicsEnvironment](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsEnvironment.html) and [GraphicsDevice](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsDevice.html) libraries to retrieve the connected monitor and record it's bounds. A Robot object is then used to create a rectangle that captures the screen in coordinates.
+
+We are not going to analyze the entire screen. Instead, starting at line 75, it defines the rows and columns that will be captured by dividing the height and width to match the number of pixels going across and up/down, then dividing
 
 ### Draw
 

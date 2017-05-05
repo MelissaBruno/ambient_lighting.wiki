@@ -12,11 +12,19 @@ At the beginning, we defined how many LED's were on each side as well as their s
 
 ### Draw
 
-Here is where pixels are captured and sent to the Arduino.
+Here is where pixels are captured:
+```
+BufferedImage image;
+image = robot[0].createScreenCapture(bounds[0]);
+screenData[0] = ((DataBufferInt)image.getRaster().getDataBuffer()).getData();
+```
+`robot[0].createScreenCapture(bounds[0]);` captures a rectangle and creates a BufferedImage object. This image is made of a _raster_, or a rectangular array of pixels. We can get the data from that raster and store it as `screenData`:
 
 ```
+screenData[0] = ((DataBufferInt)image.getRaster().getDataBuffer()).getData();
+```
 
-The important part of this is Java's [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html) and [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html#createScreenCapture(java.awt.Rectangle)) classes. ` image = robot[d].createScreenCapture(dispBounds[d]);` captures the pixels on the monitor of the area we want to analyze and sets it to the BaufferedImage object `image`. This information is then stores in `screenData`
+Starting at line 145, we pull pixels from that raster and create a single pixel by averaging out their RGB values.
 
 ### Serial Communication and Analyzing the Display Block
 

@@ -13,3 +13,4 @@
 * [Graphics Environment](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsEnvironment.html)
 * [Graphics Configuration](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsConfiguration.html)
 * [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html)
+* [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html)

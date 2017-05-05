@@ -2,7 +2,7 @@
 
 **The links located on the sidebar will guide you through this project.**
 <p align="center">
-<img src="https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/rainbow.png?raw=true">
+<img src="https://github.com/MelissaBruno/ambient_lighting/blob/master/Media/ambientall.png?raw=true">
 <br>
 </p>
 

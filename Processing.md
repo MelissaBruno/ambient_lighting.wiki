@@ -18,7 +18,7 @@ BufferedImage image;
 image = robot[0].createScreenCapture(bounds[0]);
 screenData[0] = ((DataBufferInt)image.getRaster().getDataBuffer()).getData();
 ```
-`robot[0].createScreenCapture(bounds[0]);` captures a rectangle and creates a BufferedImage object. This image is made of a _raster_, or a rectangular array of pixels. We can get the data from that raster and store it as `screenData`:
+`robot[0].createScreenCapture(bounds[0]);` captures a rectangle and creates a [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html) object. This image is made of a _raster_, or a rectangular array of pixels. We can get the data from that raster and store it as `screenData`:
 
 ```
 screenData[0] = ((DataBufferInt)image.getRaster().getDataBuffer()).getData();

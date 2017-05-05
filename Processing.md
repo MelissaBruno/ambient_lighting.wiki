@@ -8,11 +8,15 @@ Lines 55-56 utilize Java's [GraphicsEnvironment](https://docs.oracle.com/javase/
 
 Initially, I expected to take screen caps of the monitor first, then define the outer edges of each capture, average the RGB values of pixels in that area, and send that information to the Arduino. Instead, I found out I can utilize Java's [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html) class to layout a grid over the monitor (line 58).
 
-At the beginning, we defined how many LED's were on each side as well as their specific location in a rectangular grid. So now that there is a grid placed over the monitor, line 75 begins where the width and height of this grid is divided to match the LED's. In my code, there are 6 LED's on the sides and 9 on the top and bottom, so the grid is divided into 6 rows and 9 columns. Then it specifies a column along each side and a row along the top and bottom. Basically, we are defining the the boundaries of where we want to average the
+At the beginning, we defined how many LED's were on each side as well as their specific location in a rectangular grid. So now that there is a grid placed over the monitor, line 75 begins where the width and height of this grid is divided to match the LED's. In my code, there are 6 LED's on the sides and 9 on the top and bottom, so the grid is divided into 6 rows and 9 columns. Then it specifies a column along each side and a row along the top and bottom. Basically, we are defining the the boundaries of pixels that we want to average for each LED.
 
 ### Draw
 
-Here is where pixels are captured and sent to the Arduino. The important part of this is Java's [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html) and [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html#createScreenCapture(java.awt.Rectangle)) classes. ` image = robot[d].createScreenCapture(dispBounds[d]);` captures the pixels on the monitor of the area we want to analyze and sets it to the BaufferedImage object `image`. This information is then stores in `screenData`
+Here is where pixels are captured and sent to the Arduino.
+
+```
+
+The important part of this is Java's [BufferedImage](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html) and [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html#createScreenCapture(java.awt.Rectangle)) classes. ` image = robot[d].createScreenCapture(dispBounds[d]);` captures the pixels on the monitor of the area we want to analyze and sets it to the BaufferedImage object `image`. This information is then stores in `screenData`
 
 ### Serial Communication and Analyzing the Display Block
 

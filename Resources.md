@@ -7,6 +7,10 @@
 * http://fastled.io/
 * Wiki: https://github.com/FastLED/FastLED/wiki
 
+**Projects Used as Resources**
+
+* [Adalight](https://github.com/adafruit/Adalight)
+
 **Java Documentation**
 
 * [Graphics Device](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsDevice.html)

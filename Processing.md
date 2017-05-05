@@ -4,9 +4,11 @@ The code begins with two double arrays: one to keep track of the size of the mon
 
 ### Setup
 
-Lines 55-56 utilize Java's [GraphicsEnvironment](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsEnvironment.html) and [GraphicsDevice](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsDevice.html) libraries to retrieve the connected monitor and record it's bounds. A Robot object is then used to create a rectangle that captures the screen in coordinates.
+Lines 55-56 utilize Java's [GraphicsEnvironment](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsEnvironment.html) and [GraphicsDevice](https://docs.oracle.com/javase/7/docs/api/java/awt/GraphicsDevice.html) libraries to retrieve the connected monitor.
 
-We are not going to analyze the entire screen. Instead, starting at line 75, it defines the rows and columns that will be captured by dividing the height and width to match the number of pixels going across and up/down, then dividing
+Initially, I expected to take screen caps of the monitor first, then define the outer edges of each capture, average the RGB values of pixels in that area, and send that information to the Arduino. Instead, I found out I can utilize Java's [Robot](https://docs.oracle.com/javase/7/docs/api/java/awt/Robot.html) class to layout a grid over the monitor (line 58).
+
+At the beginning, we defined how many LED's were on each side as well as their specific location in a rectangular grid. So now that there is a grid placed over the monitor, line 75 begins where the width and height of this grid is divided to match the LED's. In my code, there are 6 LED's on the sides and 9 on the top and bottom, so the grid is divided into 6 rows and 9 columns. Then it specifies a column along each side and a row along the top and bottom. Basically, we are defining the the boundaries of where we want to average the
 
 ### Draw
 
